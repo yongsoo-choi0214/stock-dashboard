@@ -1,10 +1,10 @@
 {
   "fred": {
-    "last_run": "2026-12-04T06:39:38+09:00",
+    "last_run": "2026-12-04T20:08:27+09:00",
     "status": "ok",
-    "rows": 36630,
+    "rows": 36634,
     "max_date": "2026-12-03",
-    "target_rows": 190826
+    "target_rows": 190835
   },
   "krx_index": {
     "last_run": "2026-12-03T20:07:08+09:00",
@@ -14,18 +14,18 @@
     "target_rows": 301048
   },
   "us_equity": {
-    "last_run": "2026-12-04T17:51:22+09:00",
+    "last_run": "2026-12-04T20:09:52+09:00",
     "status": "ok",
     "rows": 68653,
     "max_date": "2026-12-04",
     "target_rows": 301068
   },
   "ecos": {
-    "last_run": "2026-12-04T06:40:56+09:00",
+    "last_run": "2026-12-04T20:09:46+09:00",
     "status": "ok",
-    "rows": 74413,
-    "max_date": "2026-12-03",
-    "target_rows": 190831
+    "rows": 74420,
+    "max_date": "2026-12-04",
+    "target_rows": 190842
   },
   "krx_flow": {
     "last_run": "2026-12-03T20:07:14+09:00",
@@ -34,7 +34,7 @@
     "note": "no new data"
   },
   "alfred": {
-    "last_run": "2026-12-04T06:41:07+09:00",
+    "last_run": "2026-12-04T20:09:56+09:00",
     "status": "ok",
     "rows": 4403,
     "max_date": "2026-12-03",
