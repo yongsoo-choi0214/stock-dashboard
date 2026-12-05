@@ -14,9 +14,9 @@
     "target_rows": 301074
   },
   "us_equity": {
-    "last_run": "2026-12-05T06:20:45+09:00",
+    "last_run": "2026-12-05T11:58:56+09:00",
     "status": "ok",
-    "rows": 68656,
+    "rows": 68659,
     "max_date": "2026-12-04",
     "target_rows": 301080
   },
