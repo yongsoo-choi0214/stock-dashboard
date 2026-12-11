@@ -1,60 +1,60 @@
 {
   "fred": {
-    "last_run": "2026-12-10T19:34:24+09:00",
+    "last_run": "2026-12-11T11:26:45+09:00",
     "status": "ok",
-    "rows": 36659,
-    "max_date": "2026-12-09",
-    "target_rows": 190948
+    "rows": 36668,
+    "max_date": "2026-12-10",
+    "target_rows": 190965
   },
   "krx_index": {
-    "last_run": "2026-12-10T08:59:24+09:00",
+    "last_run": "2026-12-11T11:28:34+09:00",
     "status": "ok",
-    "rows": 16236,
-    "max_date": "2026-12-09",
-    "target_rows": 301121
+    "rows": 16239,
+    "max_date": "2026-12-10",
+    "target_rows": 301138
   },
   "us_equity": {
-    "last_run": "2026-12-10T19:35:41+09:00",
+    "last_run": "2026-12-11T11:29:07+09:00",
     "status": "ok",
-    "rows": 68705,
-    "max_date": "2026-12-10",
-    "target_rows": 301135
+    "rows": 68708,
+    "max_date": "2026-12-11",
+    "target_rows": 301144
   },
   "ecos": {
-    "last_run": "2026-12-10T19:35:38+09:00",
+    "last_run": "2026-12-11T11:28:28+09:00",
     "status": "ok",
-    "rows": 74474,
-    "max_date": "2026-12-10",
-    "target_rows": 190956
+    "rows": 74480,
+    "max_date": "2026-12-11",
+    "target_rows": 190971
   },
   "krx_flow": {
-    "last_run": "2026-12-10T08:59:31+09:00",
+    "last_run": "2026-12-11T11:28:41+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
   },
   "alfred": {
-    "last_run": "2026-12-10T19:35:46+09:00",
+    "last_run": "2026-12-11T11:29:15+09:00",
     "status": "ok",
-    "rows": 4407,
-    "max_date": "2026-12-09",
-    "target_rows": 4407
+    "rows": 4410,
+    "max_date": "2026-12-10",
+    "target_rows": 4410
   },
   "krx_aux": {
-    "last_run": "2026-12-10T08:59:42+09:00",
+    "last_run": "2026-12-11T11:28:44+09:00",
     "status": "ok",
-    "rows": 32472,
-    "max_date": "2026-12-09",
-    "target_rows": 190948
+    "rows": 32478,
+    "max_date": "2026-12-10",
+    "target_rows": 190977
   },
   "krx_fundamental": {
-    "last_run": "2026-12-10T08:59:47+09:00",
+    "last_run": "2026-12-11T11:28:51+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
   },
   "krx_sector": {
-    "last_run": "2026-12-10T09:00:00+09:00",
+    "last_run": "2026-12-11T11:29:03+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
