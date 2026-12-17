@@ -1,60 +1,60 @@
 {
   "fred": {
-    "last_run": "2026-12-17T11:37:49+09:00",
+    "last_run": "2026-12-18T00:41:21+09:00",
     "status": "ok",
-    "rows": 36693,
+    "rows": 36694,
     "max_date": "2026-12-16",
-    "target_rows": 191085
+    "target_rows": 191087
   },
   "krx_index": {
-    "last_run": "2026-12-17T04:23:41+09:00",
+    "last_run": "2026-12-18T00:42:54+09:00",
     "status": "ok",
-    "rows": 16251,
-    "max_date": "2026-12-16",
-    "target_rows": 301202
+    "rows": 16254,
+    "max_date": "2026-12-17",
+    "target_rows": 301214
   },
   "us_equity": {
-    "last_run": "2026-12-17T11:39:26+09:00",
+    "last_run": "2026-12-18T00:43:35+09:00",
     "status": "ok",
-    "rows": 68766,
+    "rows": 68775,
     "max_date": "2026-12-17",
-    "target_rows": 301211
+    "target_rows": 301224
   },
   "ecos": {
-    "last_run": "2026-12-17T11:39:23+09:00",
+    "last_run": "2026-12-18T00:42:47+09:00",
     "status": "ok",
-    "rows": 74535,
+    "rows": 74542,
     "max_date": "2026-12-17",
-    "target_rows": 191086
+    "target_rows": 191094
   },
   "krx_flow": {
-    "last_run": "2026-12-17T04:23:48+09:00",
+    "last_run": "2026-12-18T00:43:02+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
   },
   "alfred": {
-    "last_run": "2026-12-17T11:39:31+09:00",
+    "last_run": "2026-12-18T00:43:38+09:00",
     "status": "ok",
     "rows": 4414,
     "max_date": "2026-12-16",
     "target_rows": 4414
   },
   "krx_aux": {
-    "last_run": "2026-12-17T04:23:55+09:00",
+    "last_run": "2026-12-18T00:43:08+09:00",
     "status": "ok",
-    "rows": 32502,
-    "max_date": "2026-12-16",
-    "target_rows": 191080
+    "rows": 32508,
+    "max_date": "2026-12-17",
+    "target_rows": 191100
   },
   "krx_fundamental": {
-    "last_run": "2026-12-17T04:24:02+09:00",
+    "last_run": "2026-12-18T00:43:17+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
   },
   "krx_sector": {
-    "last_run": "2026-12-17T04:24:14+09:00",
+    "last_run": "2026-12-18T00:43:30+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
