@@ -1,60 +1,60 @@
 {
   "fred": {
-    "last_run": "2026-12-22T12:24:59+09:00",
+    "last_run": "2026-12-23T01:33:51+09:00",
     "status": "ok",
     "rows": 36712,
     "max_date": "2026-12-21",
-    "target_rows": 191167
+    "target_rows": 191169
   },
   "krx_index": {
-    "last_run": "2026-12-22T03:47:18+09:00",
+    "last_run": "2026-12-23T01:35:18+09:00",
     "status": "ok",
-    "rows": 16260,
-    "max_date": "2026-12-21",
-    "target_rows": 301243
+    "rows": 16263,
+    "max_date": "2026-12-22",
+    "target_rows": 301262
   },
   "us_equity": {
-    "last_run": "2026-12-22T12:26:17+09:00",
+    "last_run": "2026-12-23T01:35:52+09:00",
     "status": "ok",
-    "rows": 68805,
+    "rows": 68812,
     "max_date": "2026-12-22",
-    "target_rows": 301259
+    "target_rows": 301272
   },
   "ecos": {
-    "last_run": "2026-12-22T12:26:12+09:00",
+    "last_run": "2026-12-23T01:35:09+09:00",
     "status": "ok",
-    "rows": 74576,
+    "rows": 74583,
     "max_date": "2026-12-22",
-    "target_rows": 191168
+    "target_rows": 191176
   },
   "krx_flow": {
-    "last_run": "2026-12-22T03:47:27+09:00",
+    "last_run": "2026-12-23T01:35:24+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
   },
   "alfred": {
-    "last_run": "2026-12-22T12:26:22+09:00",
+    "last_run": "2026-12-23T01:35:57+09:00",
     "status": "ok",
     "rows": 4419,
     "max_date": "2026-12-21",
     "target_rows": 4419
   },
   "krx_aux": {
-    "last_run": "2026-12-22T03:47:30+09:00",
+    "last_run": "2026-12-23T01:35:29+09:00",
     "status": "ok",
-    "rows": 32520,
-    "max_date": "2026-12-21",
-    "target_rows": 191161
+    "rows": 32526,
+    "max_date": "2026-12-22",
+    "target_rows": 191182
   },
   "krx_fundamental": {
-    "last_run": "2026-12-22T03:47:37+09:00",
+    "last_run": "2026-12-23T01:35:35+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
   },
   "krx_sector": {
-    "last_run": "2026-12-22T03:47:51+09:00",
+    "last_run": "2026-12-23T01:35:48+09:00",
     "status": "ok",
     "rows": 0,
     "note": "no new data"
