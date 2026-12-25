@@ -1,65 +1,65 @@
 {
   "fred": {
-    "last_run": "2026-12-25T11:41:12+09:00",
+    "last_run": "2026-12-26T01:22:47+09:00",
     "status": "ok",
     "rows": 36734,
     "max_date": "2026-12-24",
-    "target_rows": 191773
+    "target_rows": 191778
   },
   "krx_index": {
-    "last_run": "2026-12-25T01:15:53+09:00",
+    "last_run": "2026-12-26T01:24:24+09:00",
     "status": "ok",
     "rows": 16269,
     "max_date": "2026-12-24",
-    "target_rows": 301294
+    "target_rows": 304079
   },
   "us_equity": {
-    "last_run": "2026-12-25T11:42:47+09:00",
+    "last_run": "2026-12-26T01:27:37+09:00",
     "status": "ok",
-    "rows": 68843,
-    "max_date": "2026-12-25",
+    "rows": 68841,
+    "max_date": "2026-12-24",
     "target_rows": 304079
   },
   "ecos": {
-    "last_run": "2026-12-25T11:42:44+09:00",
+    "last_run": "2026-12-26T01:24:15+09:00",
     "status": "ok",
-    "rows": 74614,
+    "rows": 74615,
     "max_date": "2026-12-24",
-    "target_rows": 191778
+    "target_rows": 191779
   },
   "krx_flow": {
-    "last_run": "2026-12-25T01:16:02+09:00",
+    "last_run": "2026-12-26T01:24:31+09:00",
     "status": "ok",
-    "rows": 640,
+    "rows": 184,
     "max_date": "2026-12-24",
     "target_rows": 43384
   },
   "alfred": {
-    "last_run": "2026-12-25T11:42:51+09:00",
+    "last_run": "2026-12-26T01:27:42+09:00",
     "status": "ok",
     "rows": 4422,
     "max_date": "2026-12-24",
     "target_rows": 4422
   },
   "krx_aux": {
-    "last_run": "2026-12-25T01:16:06+09:00",
+    "last_run": "2026-12-26T01:24:37+09:00",
     "status": "ok",
     "rows": 32538,
     "max_date": "2026-12-24",
-    "target_rows": 191236
+    "target_rows": 191779
   },
   "krx_fundamental": {
-    "last_run": "2026-12-25T01:16:15+09:00",
+    "last_run": "2026-12-26T01:24:45+09:00",
     "status": "ok",
-    "rows": 720,
+    "rows": 207,
     "max_date": "2026-12-24",
-    "target_rows": 191767
+    "target_rows": 191779
   },
   "krx_sector": {
-    "last_run": "2026-12-25T01:18:54+09:00",
+    "last_run": "2026-12-26T01:27:33+09:00",
     "status": "ok",
-    "rows": 3760,
+    "rows": 1081,
     "max_date": "2026-12-24",
-    "target_rows": 304067
+    "target_rows": 304079
   }
 }
