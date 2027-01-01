@@ -1,65 +1,65 @@
 {
   "fred": {
-    "last_run": "2027-01-01T11:59:04+09:00",
+    "last_run": "2027-01-02T02:12:39+09:00",
     "status": "ok",
     "rows": 36765,
     "max_date": "2026-12-31",
     "target_rows": 191911
   },
   "krx_index": {
-    "last_run": "2027-01-01T02:05:09+09:00",
+    "last_run": "2027-01-02T02:14:31+09:00",
     "status": "ok",
     "rows": 16278,
     "max_date": "2026-12-30",
-    "target_rows": 304270
+    "target_rows": 304280
   },
   "us_equity": {
-    "last_run": "2027-01-01T12:00:40+09:00",
+    "last_run": "2027-01-02T02:17:40+09:00",
     "status": "ok",
     "rows": 68894,
     "max_date": "2026-12-31",
     "target_rows": 304280
   },
   "ecos": {
-    "last_run": "2027-01-01T12:00:37+09:00",
+    "last_run": "2027-01-02T02:14:25+09:00",
     "status": "ok",
-    "rows": 74666,
+    "rows": 74667,
     "max_date": "2026-12-31",
-    "target_rows": 191911
+    "target_rows": 191912
   },
   "krx_flow": {
-    "last_run": "2027-01-01T02:05:17+09:00",
+    "last_run": "2027-01-02T02:14:39+09:00",
     "status": "ok",
     "rows": 176,
     "max_date": "2026-12-30",
     "target_rows": 43408
   },
   "alfred": {
-    "last_run": "2027-01-01T12:00:57+09:00",
+    "last_run": "2027-01-02T02:17:45+09:00",
     "status": "ok",
     "rows": 4430,
     "max_date": "2026-12-31",
     "target_rows": 4430
   },
   "krx_aux": {
-    "last_run": "2027-01-01T02:05:19+09:00",
+    "last_run": "2027-01-02T02:14:42+09:00",
     "status": "ok",
     "rows": 32556,
     "max_date": "2026-12-30",
-    "target_rows": 191903
+    "target_rows": 191912
   },
   "krx_fundamental": {
-    "last_run": "2027-01-01T02:05:27+09:00",
+    "last_run": "2027-01-02T02:14:49+09:00",
     "status": "ok",
     "rows": 198,
     "max_date": "2026-12-30",
-    "target_rows": 191903
+    "target_rows": 191912
   },
   "krx_sector": {
-    "last_run": "2027-01-01T02:08:13+09:00",
+    "last_run": "2027-01-02T02:17:37+09:00",
     "status": "ok",
     "rows": 1034,
     "max_date": "2026-12-30",
-    "target_rows": 304270
+    "target_rows": 304280
   }
 }
